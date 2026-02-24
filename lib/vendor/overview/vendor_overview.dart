@@ -183,7 +183,7 @@ class _VendorOverviewState extends State<VendorOverview> {
     ];
 
     return Scaffold(
-      drawer: const VendorDrawer(currentRoute: '/vendorOverview'),
+      drawer: const VendorDrawer(currentRoute: '/VendorOverview'),
       backgroundColor: AppColors.lightGrey,
       appBar: AppBar(
         backgroundColor: AppColors.navy,

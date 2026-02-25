@@ -6,7 +6,7 @@ class ApiService {
   // 🔁 Change this when deploying
   //static const String baseUrl = "https://j3rpjd6r-8000.inc1.devtunnels.ms/api";
   //static const String baseUrl = "https://40z5ghj1-8000.inc1.devtunnels.ms/api";
-  static const String baseUrl = "http://192.168.0.105:3000/api";
+  static const String baseUrl = "http://10.79.62.212:8000/api";
   /* =======================================================
      🔐 Get Firebase ID Token (PRIVATE ROUTES)
      ======================================================= */

@@ -19,6 +19,8 @@ subprojects {
     project.evaluationDependsOn(":app")
 }
 
+// (No global compileSdk override here; plugin compileSdk issues are fixed at the plugin level.)
+
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
